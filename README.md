@@ -1,6 +1,6 @@
 # Skill: Project Progress Workflow
 
-Author: [Oleksandr Niemchenko](https://github.com/Oleksandrnie) · License: [MIT](LICENSE)
+Author: [Oleksandr Niemchenko](https://github.com/oniem23) · License: [MIT](LICENSE)
 
 A Codex skill for planning, tracking, validating, and completing substantial work in a Git repository.
 
@@ -46,4 +46,4 @@ The skill has been smoke-tested on a small refactor in a temporary Git repositor
 
 ## Feedback
 
-Open an issue or suggest an improvement via [the author's GitHub profile](https://github.com/Oleksandrnie).
+Open an issue or suggest an improvement via [the author's GitHub profile](https://github.com/oniem23).

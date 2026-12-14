@@ -6,7 +6,7 @@ compatibility: Requires a Git repository and an agent able to read and write fil
 metadata:
   version: "0.1.0"
   author: Oleksandr Niemchenko
-  github: https://github.com/Oleksandrnie
+  github: https://github.com/oniem23
 ---
 
 # Skill: Project Progress Workflow
